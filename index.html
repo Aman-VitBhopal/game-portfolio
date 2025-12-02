@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aman Kumar Singh — Game Developer • Web Developer • Simulation Designer</title>
+    <style>
+        body { margin:0; font-family:Arial, sans-serif; background:#f5f5f5; color:#222; }
+
+        header {
+            background: linear-gradient(90deg, #4f46e5, #10b981);
+            padding:28px 0 26px 0;
+            color:white;
+        }
+
+        .container { width:90%; max-width:1100px; margin:auto; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+
+        .brand { display:flex; flex-direction:column; gap:6px; }
+        .brand .name { font-size:22px; font-weight:800; letter-spacing:0.4px; margin:0; }
+        .brand .subtitle { font-size:13px; font-weight:500; opacity:0.95; margin:0; }
+
+        nav { display:flex; gap:14px; align-items:center; }
+        nav a { color:white; text-decoration:none; font-weight:700; font-size:14px; padding:6px 8px; border-radius:6px; }
+        nav a:hover { background: rgba(255,255,255,0.07); }
+
+        .hero { padding:60px 0; display:flex; flex-wrap:wrap; align-items:center; }
+        .hero div { flex:1; }
+
+        .projects { padding:40px 0; }
+        .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+        .card { background:white; border-radius:10px; box-shadow:0 3px 8px rgba(0,0,0,0.15); overflow:hidden; transition:0.25s; }
+        .card:hover { transform: translateY(-3px); }
+        .card-body { padding:15px; }
+
+        .card a { text-decoration:none; color:#4f46e5; font-weight:bold; }
+        .card a:hover { text-decoration:underline; }
+
+        .badge { display:inline-block; padding:3px 7px; background:#e5e5e5; border-radius:5px; margin-right:5px; font-size:12px; }
+
+        .section-title { font-size:28px; margin-bottom:15px; font-weight:bold; }
+
+        footer { background:#222; color:white; padding:30px 0; margin-top:30px; }
+        #contact a { color:#10b981; font-weight:bold; text-decoration:none; }
+
+        @media (max-width:700px) {
+            .container { flex-direction:column; align-items:flex-start; gap:10px; }
+            nav { width:100%; justify-content:flex-start; gap:10px; flex-wrap:wrap; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="brand">
+            <h1 class="name">Aman Kumar Singh</h1>
+            <p class="subtitle">Game Developer • Web Developer • Simulation Designer</p>
+        </div>
+
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="container hero">
+    <div>
+        <h2 style="font-size:36px; font-weight:bold;">Games, Simulations & Interactive Systems</h2>
+        <p style="margin-top:15px; font-size:18px;">I create Unity-based games, 3D educational apps, physics simulations and web applications. Explore my work below.</p>
+    </div>
+</section>
+
+<section id="projects" class="container projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="grid">
+
+        <!-- Pin Shooter -->
+        <div class="card">
+            <div class="card-body">
+                <h3>Pin Shooter (PC → Mobile)</h3>
+                <p>Physics-based pin shooter converted from PC to mobile with intuitive touch mechanics.</p>
+                <span class="badge">Unity</span>
+                <span class="badge">Mobile</span>
+                <span class="badge">Physics</span>
+            </div>
+        </div>
+
+        <!-- Anatomy Model -->
+        <div class="card">
+            <div class="card-body">
+                <h3>3D Human Anatomy Educational App</h3>
+                <p>Interactive model showing organs, bones & vascular system with click-to-reveal info.</p>
+                <span class="badge">Unity</span>
+                <span class="badge">3D</span>
+                <span class="badge">Education</span>
+            </div>
+        </div>
+
+        <!-- Drone Sim -->
+        <div class="card">
+            <div class="card-body">
+                <h3>Drone Simulation — GDD & Prototype</h3>
+                <p>Weather, lift/drag, and payload physics simulation used for training and research.</p>
+                <span class="badge">Simulation</span>
+                <span class="badge">Unity</span>
+                <span class="badge">Physics</span>
+            </div>
+        </div>
+
+        <!-- UNIQUE Snake Game -->
+        <div class="card" style="border-left: 6px solid #10b981; background:#ecfdf5;">
+            <div class="card-body">
+                <h3 style="color:#0f766e; font-size:22px; font-weight:800;">🐍 Snake Game — Web Edition</h3>
+                <p style="font-size:15px; margin-top:8px;">
+                    A clean and responsive browser-based Snake game. Play instantly with smooth controls.
+                </p>
+
+                <a href="https://ornate-frangipane-e9563f.netlify.app/" target="_blank" 
+                    style="
+                        display:inline-block;
+                        margin-top:12px;
+                        background:#10b981;
+                        color:white;
+                        padding:10px 16px;
+                        border-radius:8px;
+                        text-decoration:none;
+                        font-weight:bold;
+                        transition:0.25s;">
+                    Play Snake Game →
+                </a>
+
+                <div style="margin-top:14px;">
+                    <span class="badge" style="background:#d1fae5;">JavaScript</span>
+                    <span class="badge" style="background:#d1fae5;">Web Game</span>
+                    <span class="badge" style="background:#d1fae5;">Canvas</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="container" style="padding:40px 0;">
+    <h2 class="section-title">Contact</h2>
+    <p>You can reach me at: <a href="mailto:aman.23bcg10057@vitbhopal.ac.in">aman.23bcg10057@vitbhopal.ac.in</a></p>
+    <p>GitHub: <a href="https://github.com/Aman-VitBhopal" target="_blank">https://github.com/Aman-VitBhopal</a></p>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2025 Aman Kumar Singh. All Rights Reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>
